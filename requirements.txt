@@ -1,0 +1,13 @@
+# PyTorch 2.8.0 and torchvision 0.23.0 must use CUDA 12.8 wheels on Blackwell.
+torch==2.8.0
+torchvision==0.23.0
+diffusers==0.33.1
+transformers==4.51.3
+huggingface-hub==0.36.2
+accelerate==1.6.0
+sentencepiece==0.2.0
+safetensors>=0.4.3,<1
+beautifulsoup4>=4.12,<5
+ftfy>=6.2,<7
+Pillow>=10,<12
+numpy>=1.26,<3

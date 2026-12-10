@@ -1,0 +1,296 @@
+{
+  "validated_on": "2026-12-09",
+  "data_root": "/data/generative-model-final-project",
+  "model": {
+    "model_id": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+    "revision": "e102b3591cc82e97071b8b4cb90d834d0c487207",
+    "path": "/data/generative-model-final-project/models/PixArt-Sigma-XL-2-1024-MS",
+    "metadata_source": "https://huggingface.co",
+    "download_endpoint": "https://hf-mirror.com",
+    "transport": "http",
+    "direct_large_file_transfer": true,
+    "verified_at": "2026-12-09T03:28:05.910295+00:00",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "bytes": 1574,
+        "sha256": "58fa053faf7dc441f21811a1d0c0374217bcd005bcbf225c4a762a785aa8daa3",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "README.md",
+        "bytes": 5509,
+        "sha256": "0f44a27ede142b5ef109c5112c4604c3cb60e869356684cbc1c66f0cb9f98a23",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "model_index.json",
+        "bytes": 400,
+        "sha256": "48717b6754c57ffc40baafd747dafaa3ddfbc4b4c6b7932ab7f472c88665cd06",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "scheduler/scheduler_config.json",
+        "bytes": 655,
+        "sha256": "ec1638ad7fce60b92870623ae6d9472ca4f005cdb2694b74cf86ae78e1d1e0d5",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "text_encoder/config.json",
+        "bytes": 747,
+        "sha256": "a0d07392b904954847f901e6ccf25538efc4142fb4c7b59065a06bbdb7eabff8",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "text_encoder/model-00001-of-00002.safetensors",
+        "bytes": 9989150328,
+        "sha256": "eb529f693f4b17773a24e787fcba29486d5e1700dadcc20bb91e4c8b00212d08",
+        "upstream_lfs_sha256": "eb529f693f4b17773a24e787fcba29486d5e1700dadcc20bb91e4c8b00212d08"
+      },
+      {
+        "path": "text_encoder/model-00002-of-00002.safetensors",
+        "bytes": 9060119392,
+        "sha256": "58f33f4acba7a5502b6b3e4cb7863f8fd503d5012016428099bb460c98e2fe77",
+        "upstream_lfs_sha256": "58f33f4acba7a5502b6b3e4cb7863f8fd503d5012016428099bb460c98e2fe77"
+      },
+      {
+        "path": "text_encoder/model.safetensors.index.json",
+        "bytes": 19886,
+        "sha256": "fb4665a1a122b7e5270f0e4494c653839c11a5a978e03b0df6dfa714258716e6",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "tokenizer/special_tokens_map.json",
+        "bytes": 2201,
+        "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "tokenizer/spiece.model",
+        "bytes": 791656,
+        "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+        "upstream_lfs_sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+      },
+      {
+        "path": "tokenizer/tokenizer_config.json",
+        "bytes": 2349,
+        "sha256": "8463612fde6595bf924e405f08192e1c58887e71332db2b9b287052dd3e180e1",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "transformer/config.json",
+        "bytes": 785,
+        "sha256": "0177a2e8a9480c52ba339d1bcdc89c2ec63f2f846c49f8aae24dd1ae1654f939",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "transformer/diffusion_pytorch_model.safetensors",
+        "bytes": 2443492488,
+        "sha256": "2fa4dee9229c02b03163f57bdb8e80c7a5ee364b7161796abe9c05e8dd13f239",
+        "upstream_lfs_sha256": "2fa4dee9229c02b03163f57bdb8e80c7a5ee364b7161796abe9c05e8dd13f239"
+      },
+      {
+        "path": "vae/config.json",
+        "bytes": 631,
+        "sha256": "f18b16fa4381c90ab44a3d7abd2e90afd05a2c31b8ca69998bc93c6453aeb7b7",
+        "upstream_lfs_sha256": null
+      },
+      {
+        "path": "vae/diffusion_pytorch_model.safetensors",
+        "bytes": 334643238,
+        "sha256": "1b909373b28f2137098b0fd9dbc6f97f8410854f31f84ddc9fa04b077b0ace2c",
+        "upstream_lfs_sha256": "1b909373b28f2137098b0fd9dbc6f97f8410854f31f84ddc9fa04b077b0ace2c"
+      }
+    ],
+    "bytes": 21828231839,
+    "status": "verified"
+  },
+  "dataset": {
+    "dataset": "MS-COCO 2014",
+    "source_split": "validation",
+    "status": "verified",
+    "verified_at": "2026-12-09T03:09:37.799744+00:00",
+    "image_count": 40504,
+    "caption_count": 202654,
+    "evaluation_count": 30000,
+    "sampling_seed": 42,
+    "sampling": "random.sample(sorted image IDs), then sorted",
+    "caption_rule": "lowest annotation ID per image",
+    "prompt_file": "/data/generative-model-final-project/datasets/coco2014/prompts/coco2014_val_30000_seed42.jsonl",
+    "prompt_sha256": "cf4b3ee0e4297a387e17adc98b3b053c7bcf2850765d08deeb4cdc8040f12723",
+    "annotation_sha256": "7da4cc45cb76ee1642d163e846e1e0a33feffac2e841c9c426d585ea499165a4",
+    "protocol_note": "Project-defined subset; not claimed to match any paper exact 30K IDs.",
+    "archives": [
+      {
+        "file": "val2014.zip",
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/zips/val2014.zip",
+        "bytes": 6645013297,
+        "sha256": "fe9be816052049c34717e077d9e34aa60814a55679f804cd043e3cbee3b9fde0"
+      },
+      {
+        "file": "annotations_trainval2014.zip",
+        "url": "https://s3.amazonaws.com/images.cocodataset.org/annotations/annotations_trainval2014.zip",
+        "bytes": 252872794,
+        "sha256": "031296bbc80c45a1d1f76bf9a90ead27e94e99ec629208449507a4917a3bf009"
+      }
+    ],
+    "license_source": "https://cocodataset.org/#termsofuse"
+  },
+  "dataset_audit": {
+    "status": "passed",
+    "validation_images": 40504,
+    "caption_annotations": 202654,
+    "unique_evaluation_images": 30000,
+    "prompt_rows": 30000,
+    "image_modes": {
+      "RGB": 40438,
+      "L": 66
+    },
+    "checks": [
+      "All image headers and dimensions readable and match annotations",
+      "All selected captions match source annotation and image ID",
+      "Fixed 30K selection identical under inference Python 3.10",
+      "Per-image seeds and index sequence verified"
+    ],
+    "prompt_sha256": "cf4b3ee0e4297a387e17adc98b3b053c7bcf2850765d08deeb4cdc8040f12723"
+  },
+  "environment": {
+    "executable": "/data/generative-model-final-project/envs/pixart/bin/python",
+    "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+    "versions": {
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "diffusers": "0.33.1",
+      "transformers": "4.51.3",
+      "huggingface-hub": "0.36.2",
+      "accelerate": "1.6.0",
+      "sentencepiece": "0.2.0",
+      "safetensors": "0.5.3",
+      "beautifulsoup4": "4.15.0",
+      "ftfy": "6.3.1",
+      "Pillow": "11.3.0",
+      "numpy": "1.26.4"
+    },
+    "creation": "Independent Conda copy of previously validated local Python 3.10/CUDA 12.8 environment; requirements installed in this copy only.",
+    "source_environment": "/data/Multimodal-final-project/cache/conda_envs/pearl"
+  },
+  "inference": {
+    "pipeline": "PixArtSigmaPipeline",
+    "scheduler": "DPMSolverMultistepScheduler",
+    "dtype": "float16",
+    "generation": {
+      "num_inference_steps": 20,
+      "guidance_scale": 4.5,
+      "height": 1024,
+      "width": 1024,
+      "negative_prompt": "",
+      "clean_caption": true,
+      "use_resolution_binning": false,
+      "max_sequence_length": 300
+    },
+    "batch_size": 1,
+    "warmup_runs_per_process": 1,
+    "offline": true,
+    "attention_processors": [
+      "AttnProcessor2_0"
+    ],
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+    "acceleration_method": null
+  },
+  "runs": [
+    {
+      "name": "cactus_smoke",
+      "manifest": "/data/generative-model-final-project/outputs/cactus_smoke/run.json",
+      "images": [
+        {
+          "prompt": "A small cactus with a happy face in the Sahara desert.",
+          "seed": 42,
+          "output": "00000.png",
+          "sha256": "47cca6a77b1cb9a5de73e25bb57245d09860bd898dddde4192fac68ded8273cf",
+          "pipeline_seconds": 1.430056263001461,
+          "peak_allocated_gib": 14.459428310394287,
+          "peak_reserved_gib": 16.46484375,
+          "pixel_std": 67.17703552723935,
+          "pixel_min": 0,
+          "pixel_max": 255
+        }
+      ],
+      "mean_pipeline_seconds": 1.430056263001461,
+      "model_load_seconds": 7.644681947000208,
+      "source_sha256": {
+        "scripts/infer.py": "4ff5f59d8579fc52b9d0995271707a5243c0bad7d532ea1b01022db5ef5a9aeb",
+        "scripts/project_paths.py": "e8205e9afc3e7522d58099861d375668395530bbf99e3be390aaf4352f75b68d",
+        "requirements.txt": "f205958ab0d470530763dc14999757816fdba4b5473cfa45c6594c66ce09041d"
+      }
+    },
+    {
+      "name": "coco_smoke",
+      "manifest": "/data/generative-model-final-project/outputs/coco_smoke/run.json",
+      "images": [
+        {
+          "index": 0,
+          "image_id": 42,
+          "caption_id": 641613,
+          "prompt": "This wire metal rack holds several pairs of shoes and sandals",
+          "reference_image": "val2014/COCO_val2014_000000000042.jpg",
+          "width": 640,
+          "height": 478,
+          "seed": 42,
+          "output": "00000_coco_000000000042.png",
+          "sha256": "4a6636ce9bd8dfbbc88a31b3ff3dd249f51a994c138c179dbfbe0510ab00ec6e",
+          "pipeline_seconds": 1.4360689559980528,
+          "peak_allocated_gib": 14.459428310394287,
+          "peak_reserved_gib": 16.46484375,
+          "pixel_std": 79.77922199761677,
+          "pixel_min": 0,
+          "pixel_max": 255
+        },
+        {
+          "index": 1,
+          "image_id": 73,
+          "caption_id": 593422,
+          "prompt": "A motorcycle parked in a parking space next to another motorcycle.",
+          "reference_image": "val2014/COCO_val2014_000000000073.jpg",
+          "width": 565,
+          "height": 640,
+          "seed": 43,
+          "output": "00001_coco_000000000073.png",
+          "sha256": "8b704377c56183cc5cfe399c8c663eac6806590860744f5dc6af157ab5f22bdc",
+          "pipeline_seconds": 1.4303560750049655,
+          "peak_allocated_gib": 14.459428310394287,
+          "peak_reserved_gib": 16.46484375,
+          "pixel_std": 82.67733921894131,
+          "pixel_min": 0,
+          "pixel_max": 255
+        },
+        {
+          "index": 2,
+          "image_id": 74,
+          "caption_id": 145996,
+          "prompt": "A picture of a dog laying on the ground.",
+          "reference_image": "val2014/COCO_val2014_000000000074.jpg",
+          "width": 640,
+          "height": 426,
+          "seed": 44,
+          "output": "00002_coco_000000000074.png",
+          "sha256": "6b0c6031a9e4e34e4e0bab51f387f31d5d6f0b1c27bda2784c1fdcb1bca7b0b6",
+          "pipeline_seconds": 1.4363421169982757,
+          "peak_allocated_gib": 14.459428310394287,
+          "peak_reserved_gib": 16.46484375,
+          "pixel_std": 67.38113069879061,
+          "pixel_min": 0,
+          "pixel_max": 255
+        }
+      ],
+      "mean_pipeline_seconds": 1.4342557160004314,
+      "model_load_seconds": 5.873807712996495,
+      "source_sha256": {
+        "scripts/infer.py": "4ff5f59d8579fc52b9d0995271707a5243c0bad7d532ea1b01022db5ef5a9aeb",
+        "scripts/project_paths.py": "e8205e9afc3e7522d58099861d375668395530bbf99e3be390aaf4352f75b68d",
+        "requirements.txt": "f205958ab0d470530763dc14999757816fdba4b5473cfa45c6594c66ce09041d"
+      }
+    }
+  ],
+  "visual_inspection": "All four generated images were viewed; dimensions and content agree with prompts.",
+  "limits": "Smoke tests only, shared GPU; no controlled acceleration benchmark, FID, or CLIP evaluation."
+}
