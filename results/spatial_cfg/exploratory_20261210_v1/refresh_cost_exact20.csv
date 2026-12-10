@@ -1,0 +1,5 @@
+refresh_interval,full_refresh_steps,total_steps,asymmetric_token_units_ratio,matched_token_units_ratio,note
+2,10,20,0.8125,0.875,Exact 20-step token-unit model; not measured FLOPs or latency.
+3,7,20,0.75625,0.8375,Exact 20-step token-unit model; not measured FLOPs or latency.
+5,4,20,0.7,0.8,Exact 20-step token-unit model; not measured FLOPs or latency.
+10,2,20,0.6625,0.775,Exact 20-step token-unit model; not measured FLOPs or latency.

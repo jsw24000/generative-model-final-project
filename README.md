@@ -163,3 +163,14 @@ Official resources: [PixArt-Sigma code](https://github.com/PixArt-alpha/PixArt-s
 [COCO terms](https://cocodataset.org/#termsofuse).
 Upstream model and dataset terms remain applicable; no new license for those
 assets is assigned by this project.
+
+## Spatial CFG exploratory experiments
+
+E1–E3 investigate guidance spatial compressibility, causal reconstruction-error
+signals, and real matched-support sparse Transformer computation. See
+[experiment commands](experiments/spatial_cfg/README.md),
+[implementation and protocol](docs/spatial_cfg/experiment_design.md),
+[Chinese experiment report](docs/spatial_cfg/experiment_report.md), and
+[open research questions](docs/spatial_cfg/research_questions.md).
+Experiment artifacts remain under `/data/generative-model-final-project/outputs/spatial_cfg/`.
+The original baseline script and its requirements are unchanged.

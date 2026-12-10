@@ -1,0 +1,12 @@
+{
+  "stage": "smoke",
+  "run_name": "smoke_20261210_v1",
+  "samples": "first 2 prepared COCO rows and diagnostic 00",
+  "steps": 20,
+  "resolution": [1024, 1024],
+  "dtype": "float16",
+  "guidance_scale": 4.5,
+  "anchor_sides": [64, 48, 32, 16],
+  "hidden_layers": [0, 13, 27],
+  "require_exact_baseline_and_full_token_equivalence": true
+}

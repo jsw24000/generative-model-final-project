@@ -1,0 +1,6 @@
+# Existing analysis packages used for this run; no installation was performed.
+scipy==1.15.3
+matplotlib==3.10.9
+pandas==2.3.3
+scikit-learn==1.7.2
+lpips==0.1.4

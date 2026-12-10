@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "formal_run": "/data/generative-model-final-project/outputs/spatial_cfg/exploratory_20261210_v1",
+  "smoke_run": "/data/generative-model-final-project/outputs/spatial_cfg/smoke_20261210_v1",
+  "report": "docs/spatial_cfg/experiment_report.md",
+  "summary_directory": "/home/3dsm/Desktop/JSWprobe/generative-model-final-project/results/spatial_cfg/exploratory_20261210_v1",
+  "trajectories": 66,
+  "formal_pngs": 698,
+  "figure_pngs": 24,
+  "figure_pdfs": 24,
+  "unit_tests": 5,
+  "native_and_capture_linf": 0.0,
+  "full_support_linf": 0.0,
+  "paired_metric_protocol": {
+    "image_size": 256,
+    "resize": "PIL Lanczos RGB",
+    "ssim": "11x11 Gaussian sigma=1.5, valid window, C1=.01^2 C2=.03^2, population moments",
+    "lpips": "lpips 0.1.4 VGG pretrained, existing local backbone",
+    "lpips_unavailable_reason": null,
+    "clip_score": null,
+    "clip_reason": "No installed CLIP evaluator and no prepared CLIP model; no new expert model downloaded.",
+    "interpretation": "Paired change relative to full CFG, not absolute quality or text adherence.",
+    "completed_at": "2026-12-10T11:28:11.252267+00:00"
+  },
+  "source_sha256": {
+    "experiments/spatial_cfg/e2_error_prediction.py": "f815025cda1b8b2136f8858ea4dfe4492021e683a85540de3ee740bbf4c636ff",
+    "experiments/spatial_cfg/__init__.py": "ebf3ff9fedeeab45e8445253beb5f38b63a9644276ac2888b467e61d1859be5a",
+    "experiments/spatial_cfg/e3_matched_support.py": "e2daddc3b54841fd2a1fc1176239c959555a31afb94658e9478c93d789ec6e13",
+    "experiments/spatial_cfg/analyze.py": "3b172ac199b0713f9e712b08b12200a5d03ad8082a3e7162afc9cef655a76962",
+    "experiments/spatial_cfg/phase_controls.py": "0a5abd2a558a99a8e7131ae52d522bd2701130a65fc01ffefef07edb29cd845f",
+    "experiments/spatial_cfg/refine_figures.py": "72d746d587199ade19b8ac513b879d8803ed498b88c6df3d43e229ebe021ebd0",
+    "experiments/spatial_cfg/audit_run.py": "5c3af2d1e73eb1a16c3cd9c39130450c4c1efab328f9e71307aaa8d36ea6351c",
+    "experiments/spatial_cfg/run_suite.py": "5dc5081ca269b8b042e3bcace0f66bfdad847e10cebc37bd683d5d310dc494d6",
+    "experiments/spatial_cfg/e1_compressibility.py": "413b414f16e0b09273bdb01a5e863b7f89e74680ce674f4c75f27a204983a9c0",
+    "experiments/spatial_cfg/tests/test_geometry.py": "a63800dfad96da97cacbb346423ed950fc7748e046d288ed993f530cffce4991",
+    "experiments/spatial_cfg/core/__init__.py": "da1f7a13efc7804928badefec67268359d1faf1925ad0f175334cfb93d4cd1a0",
+    "experiments/spatial_cfg/core/instrument.py": "3dadc9b96b9cd61faf0914172382dd8d15804098fc0adb7989582e2381a216a8",
+    "experiments/spatial_cfg/core/forward.py": "35b464f6152fb7a7dd880155d69373e081689334bc9ebb43855d04c24bf737e7",
+    "experiments/spatial_cfg/core/runtime.py": "a284552bc01ba1c7703e80b45105d1354b4ff9846943c98c0267edde0c28d53c",
+    "experiments/spatial_cfg/core/spatial.py": "4652947579009b0c5cd41da3b4f29f25abf3b0c844e1b447a9b3a3a1d9b40966"
+  },
+  "no_commit_or_push": true,
+  "limits": [
+    "CLIP/FID not run; no prepared CLIP evaluator",
+    "E2 anchor observations teacher-simulated",
+    "E3 closed-loop 12 prompts, timing 2 prompts",
+    "No exclusive GPU reservation or clock locking"
+  ]
+}

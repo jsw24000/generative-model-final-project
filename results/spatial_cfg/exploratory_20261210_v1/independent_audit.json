@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "trajectories": 66,
+  "verified_pngs": 698,
+  "effective_guidance_definition_linf": 0.0,
+  "native_scheduler_cfg_linf": 0.0,
+  "baseline_unchanged": {
+    "scripts/infer.py": "4ff5f59d8579fc52b9d0995271707a5243c0bad7d532ea1b01022db5ef5a9aeb",
+    "scripts/project_paths.py": "e8205e9afc3e7522d58099861d375668395530bbf99e3be390aaf4352f75b68d",
+    "requirements.txt": "f205958ab0d470530763dc14999757816fdba4b5473cfa45c6594c66ce09041d"
+  },
+  "native_sources_unchanged": {
+    "pipeline_call": true,
+    "transformer_forward": true,
+    "patch_embed": true
+  },
+  "predictor_split_disjoint": true,
+  "required_stamps": [
+    "collection_complete",
+    "e1_complete",
+    "e2_complete",
+    "e3_same_state_complete",
+    "e3_closed_complete",
+    "performance",
+    "analysis_complete",
+    "suite_complete",
+    "phase_controls_complete"
+  ],
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "diffusers": "0.33.1",
+    "transformers": "4.51.3",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "lpips": "0.1.4"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 570.211.01, 97887 MiB"
+}
