@@ -174,3 +174,16 @@ signals, and real matched-support sparse Transformer computation. See
 [open research questions](docs/spatial_cfg/research_questions.md).
 Experiment artifacts remain under `/data/generative-model-final-project/outputs/spatial_cfg/`.
 The original baseline script and its requirements are unchanged.
+
+## Spatial CFG Stage 2
+
+E4–E8 study patch/position controls, all 28 layers of branch differences,
+cross-branch context recovery, conditional-guided reconstruction and temporal CFG.
+See the [commands](experiments/spatial_cfg/stage2/README.md),
+[design](docs/spatial_cfg/stage2_experiment_design.md),
+[Chinese report](docs/spatial_cfg/stage2_experiment_report.md),
+[method decision](docs/spatial_cfg/stage2_method_decision.md), and
+[measured summaries and audit](results/spatial_cfg/stage2_20261212_v1/).
+The new run is `stage2_20261212_v1`; large artifacts remain on `/data`.
+Experiments run serially with bounded CPU threads. Oracle results are separated
+from real acceleration, and Stage 1 artifacts and baseline code are preserved.

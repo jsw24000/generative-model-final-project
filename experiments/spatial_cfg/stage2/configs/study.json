@@ -1,0 +1,15 @@
+{
+  "run": "stage2_20261212_v1",
+  "source_run": "exploratory_20261210_v1",
+  "mechanism_coco": 6,
+  "mechanism_diagnostic": 6,
+  "anchor_side": 32,
+  "representative_layers": [0, 6, 13, 20, 27],
+  "representative_steps": [0, 9, 19],
+  "torch_threads": 2,
+  "torch_interop_threads": 1,
+  "resource_poll_seconds": 5,
+  "e7_train_validation_test": [30, 5, 15],
+  "e8_train_test": [35, 15],
+  "note": "Fixed exploratory study. CLI changes run name only; sample counts are audited against this study."
+}

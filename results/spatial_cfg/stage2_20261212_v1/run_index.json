@@ -1,0 +1,19 @@
+{
+  "run": "stage2_20261212_v1",
+  "artifacts": "/data/generative-model-final-project/outputs/spatial_cfg/stage2_20261212_v1",
+  "figures": "/data/generative-model-final-project/outputs/spatial_cfg/stage2_20261212_v1/figures",
+  "counts": {
+    "e4": 108,
+    "e5": 6720,
+    "e5_submodules": 540,
+    "e5_downstream": 54,
+    "e6_local": 1260,
+    "e6": 396,
+    "e7": 18600,
+    "e8": 37752,
+    "e8_structure": 10428,
+    "scheduler": 19932
+  },
+  "aggregation": "time within trajectory; repeated seeds within base_id; then across independent base prompts; groups separate",
+  "stage1_untouched": true
+}
