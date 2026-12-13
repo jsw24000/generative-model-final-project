@@ -1,0 +1,18 @@
+{
+  "python": "3.10.20 (main, Jun 11 2026, 15:17:37) [GCC 14.3.0]",
+  "executable": "/data/generative-model-final-project/envs/pixart/bin/python",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "torchvision": "0.23.0+cu128",
+    "diffusers": "0.33.1",
+    "transformers": "4.51.3",
+    "safetensors": "0.5.3",
+    "numpy": "1.26.4",
+    "lpips": "0.1.4"
+  },
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition, 570.211.01, 97887 MiB",
+  "data_mount": "TARGET SOURCE       FSTYPE OPTIONS\n/data  /dev/nvme0n1 ext4   rw,relatime",
+  "git_root": "/home/3dsm/Desktop/JSWprobe/generative-model-final-project",
+  "git_head_at_start": "3cf51ba05a74b60199cf5123c9f5aa8ba6535883",
+  "no_new_downloads": true
+}

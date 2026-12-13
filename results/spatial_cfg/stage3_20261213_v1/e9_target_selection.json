@@ -1,0 +1,11 @@
+{
+  "selected_student_targets": [
+    32,
+    16
+  ],
+  "skip_q8": true,
+  "reason": "Pilot6 COCO: q8 early LPIPS0.142 and continuous14 LPIPS0.2475, much worse than q16/32; q16 early0.0317 vs q32 early0.0225; q32 middle0.0562 vs q16 middle0.0998",
+  "pilot_only": true,
+  "final_test_unseen": true,
+  "oracle_acceleration": false
+}

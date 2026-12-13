@@ -1,0 +1,92 @@
+{
+  "selection_cohort": "validation only; final test unseen",
+  "selected_student_variant": "best_middle_student",
+  "validation_lpips": {
+    "best_early_student": 0.3850972682237625,
+    "best_lf": 0.4450798600912094,
+    "best_middle_student": 0.2855113446712494,
+    "best_refresh": 0.4214226096868515,
+    "cache2": 0.19732678607106208,
+    "conditional": 0.49960944056510925,
+    "cutoff14": 0.050088734924793245,
+    "extrapolate2": 0.1913233608007431,
+    "full12": 0.1523344662040472,
+    "full16": 0.09449417293071746,
+    "full18": 0.07542047910392284,
+    "full20": 0.0,
+    "oracle16early32middle": 0.1449396200478077,
+    "oracle32_first14": 0.1309860236942768,
+    "s0_full64": 0.4794877201318741,
+    "s1_lf32": 0.4768847405910492,
+    "s2_lf16": 0.46316217482089994,
+    "best_early_student_long": 0.3608840346336365,
+    "best_lf_long": 0.43272934257984164,
+    "best_middle_student_long": 0.2871342465281487,
+    "best_refresh_long": 0.3999076187610626,
+    "s0_full64_long": 0.4794877201318741,
+    "s1_lf32_long": 0.4768847405910492
+  },
+  "test_plans": {
+    "full20": {},
+    "conditional": {
+      "online": "conditional"
+    },
+    "cutoff14": {
+      "online": "late_cutoff"
+    },
+    "cache2": {
+      "online": "cache"
+    },
+    "extrapolate2": {
+      "online": "extrapolate"
+    },
+    "full18": {
+      "steps": 18
+    },
+    "full16": {
+      "steps": 16
+    },
+    "full12": {
+      "steps": 12
+    },
+    "s0_full64": {
+      "expert": "s0_full64"
+    },
+    "s1_lf32": {
+      "expert": "s1_lf32"
+    },
+    "s2_lf16": {
+      "expert": "s2_lf16"
+    },
+    "s0_full64_long": {
+      "expert": "s0_full64_long"
+    },
+    "s1_lf32_long": {
+      "expert": "s1_lf32_long"
+    },
+    "selected_student": {
+      "expert": "lf32_layer27",
+      "schedule": "middle_student"
+    },
+    "s0_selected_schedule": {
+      "expert": "s0_full64_long",
+      "schedule": "middle_student"
+    },
+    "oracle32_first14": {
+      "oracle": {
+        "q": 32,
+        "window": "first14_conly"
+      }
+    }
+  },
+  "test_locked_before_generation": true,
+  "model_checkpoints": {
+    "s1_lf32": "70544a2e0452b67e03753397be13f689f6c45e727500c51b28db859615bf8d1f",
+    "lf32_layer27": "651012d37537461673d43d2fc3a02cd31395d41264fb96a12aa4eb066c2cc003",
+    "s1_lf32_long": "70544a2e0452b67e03753397be13f689f6c45e727500c51b28db859615bf8d1f",
+    "s0_full64_long": "e666199fe28c51bd8863203d7b5af8379f02c20991eddaf8a80212af0d2a9980",
+    "s2_lf16": "efd937e0c9cb826679cc614ce93226e643b206ba6caf958b629928e2b823f9ea",
+    "s0_full64": "e666199fe28c51bd8863203d7b5af8379f02c20991eddaf8a80212af0d2a9980"
+  },
+  "expansion_requires_offline_gate_and_beating_conditional": true
+}

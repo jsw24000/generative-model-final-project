@@ -1,0 +1,10 @@
+{
+  "phase": "mid-benchmark snapshot, not every-trial thermal history",
+  "query": [
+    "nvidia-smi",
+    "--query-gpu=temperature.gpu,clocks.sm,power.draw,power.limit,clocks_throttle_reasons.active,clocks_throttle_reasons.sw_thermal_slowdown,clocks_throttle_reasons.hw_thermal_slowdown",
+    "--format=csv"
+  ],
+  "output": "temperature.gpu, clocks.current.sm [MHz], power.draw [W], power.limit [W], clocks_event_reasons.active, clocks_event_reasons.sw_thermal_slowdown, clocks_event_reasons.hw_thermal_slowdown\n86, 2422 MHz, 547.88 W, 600.00 W, 0x0000000000000004, Not Active, Not Active\n",
+  "global_gpu_configuration_modified": false
+}

@@ -1,0 +1,15 @@
+{
+  "records": 40,
+  "prompts": 10,
+  "variants": [
+    "full20",
+    "selected_student",
+    "cutoff14",
+    "full16"
+  ],
+  "reviewer": "assistant visual review of saved images; not an external human study",
+  "blinded": false,
+  "use": "exploratory attribute checks; no automatic accuracy or aggregate absolute-quality score",
+  "selection_use": false,
+  "source": "project handwritten diagnostic prompts; exact text/seed in split_manifest.json"
+}

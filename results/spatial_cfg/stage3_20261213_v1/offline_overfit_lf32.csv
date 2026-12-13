@@ -1,0 +1,3 @@
+phase,relative_l2_mean,relative_l2_count,cosine_mean,cosine_count,amplitude_ratio_mean,amplitude_ratio_count,normalized_mse_mean,normalized_mse_count,zero_mse_mean,zero_mse_count
+early,0.31300367414951324,2,0.9501926004886627,2,0.9120570371548335,2,0.09471498243510718,2,0.9999999701976776,2
+middle,0.4076169356703758,2,0.9070919528603554,2,0.8962279446423054,2,0.17081150738522408,2,0.9999999813735485,2

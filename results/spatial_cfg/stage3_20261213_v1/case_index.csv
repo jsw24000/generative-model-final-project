@@ -1,0 +1,5 @@
+cohort,id,lpips,path
+test,coco_000000132499,0.1375949084758758,/data/generative-model-final-project/outputs/spatial_cfg/stage3_20261213_v1/figures/case_coco_000000132499.png
+test,coco_000000564484,0.1796787679195404,/data/generative-model-final-project/outputs/spatial_cfg/stage3_20261213_v1/figures/case_coco_000000564484.png
+test,coco_000000445313,0.3746604919433594,/data/generative-model-final-project/outputs/spatial_cfg/stage3_20261213_v1/figures/case_coco_000000445313.png
+test,coco_000000500477,0.4103983044624328,/data/generative-model-final-project/outputs/spatial_cfg/stage3_20261213_v1/figures/case_coco_000000500477.png

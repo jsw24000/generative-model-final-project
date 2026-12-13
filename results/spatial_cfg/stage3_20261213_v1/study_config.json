@@ -1,0 +1,35 @@
+{
+  "run": "stage3_20261213_v1",
+  "seed": 20261213,
+  "precision": "FP16 Teacher and deployment; autocast FP16 Expert training, FP32 losses",
+  "model": "PixArt-Sigma-XL-2-1024-MS",
+  "steps": 20,
+  "cfg_scale": 4.5,
+  "resolution": 1024,
+  "negative_prompt": "",
+  "resolution_binning": false,
+  "feature_tap": "zero-based blocks 6/13/27 output",
+  "initial_split": [
+    30,
+    10,
+    10
+  ],
+  "new_final_test": 60,
+  "expert_width": 64,
+  "expert_blocks": 3,
+  "teacher_steps": [
+    0,
+    13
+  ],
+  "initial_training_updates": 1200,
+  "expansion_gate": "validation relative-L2 < 0.85, cosine > 0.5 AND closed-loop improvement over C-only",
+  "e11_gate": "B2 LF relative-L2 < 0.5 and cosine > 0.8; otherwise stop B3",
+  "no_automatic_commit_or_push": true,
+  "budget_refinement_updates": 3600,
+  "budget_refinement_models": [
+    "s0_full64",
+    "s1_lf32",
+    "lf32_layer27"
+  ],
+  "budget_refinement_is_post_pilot": true
+}

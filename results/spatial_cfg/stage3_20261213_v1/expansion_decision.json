@@ -1,0 +1,18 @@
+{
+  "expanded_teacher_collection": false,
+  "expanded_training": false,
+  "on_policy_collection": false,
+  "offline_gate": {
+    "relative_l2_max": 0.85,
+    "cosine_min": 0.5
+  },
+  "best_model": "lf32_layer27",
+  "observed_validation_relative_l2": 0.9327898613,
+  "observed_validation_cosine": 0.3618633644,
+  "reason": "Initial and 3x-budget independent validation both fail prediction gate; no larger model/data or on-policy collection. Final held-out evaluation is still run.",
+  "final_test_unused_for_gate": true,
+  "budget_check_completed": true,
+  "extended_best_model": "lf32_layer27_long",
+  "extended_validation_relative_l2": 0.908956,
+  "extended_validation_cosine": 0.4066
+}

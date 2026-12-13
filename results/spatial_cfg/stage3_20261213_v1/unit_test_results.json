@@ -1,0 +1,8 @@
+{
+  "tests_run": 6,
+  "successful": true,
+  "failures": 0,
+  "errors": 0,
+  "torch_threads": 2,
+  "interop_threads": 1
+}

@@ -1,0 +1,20 @@
+{
+  "run": "stage3_20261213_v1",
+  "large_artifacts": "/data/generative-model-final-project/outputs/spatial_cfg/stage3_20261213_v1",
+  "summary_tables": "/home/3dsm/Desktop/JSWprobe/generative-model-final-project/results/spatial_cfg/stage3_20261213_v1",
+  "sources": [
+    "e9_offline.csv",
+    "e11.csv",
+    "e11_alignment.csv",
+    "metrics_pilot.csv",
+    "metrics_validation.csv",
+    "metrics_test.csv",
+    "metrics_diagnostic.csv",
+    "metrics_timing.csv",
+    "performance.json"
+  ],
+  "figures": "/data/generative-model-final-project/outputs/spatial_cfg/stage3_20261213_v1/figures",
+  "oracle_is_not_acceleration": true,
+  "bootstrap": "2000 resamples of prompt/image groups seed20261213",
+  "no_commit_or_push": true
+}

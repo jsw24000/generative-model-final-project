@@ -1,0 +1,16 @@
+{
+  "native_hook_linf": 0.0,
+  "native_trajectory_linf": 0.0,
+  "zero_expert_vs_conly_latent_linf": 0.0,
+  "unconditional_calls_zero_expert": 0,
+  "conditional_calls": 20,
+  "split_groups_disjoint": true,
+  "teacher_frozen": true,
+  "stage1_label_linf": 0.0,
+  "tap_shape": [
+    1,
+    1152,
+    32,
+    32
+  ]
+}

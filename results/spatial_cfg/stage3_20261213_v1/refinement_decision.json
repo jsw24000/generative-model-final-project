@@ -1,0 +1,11 @@
+{
+  "reason": "Check finite initial training budget before concluding failure; preserve initial 1200-update controls",
+  "new_budget": 3600,
+  "same_parameters_and_data": true,
+  "offline_scores": {
+    "s1_lf32_long": 0.9360032463166191,
+    "lf32_layer27_long": 0.823946862796405
+  },
+  "selected_long_lf": "lf32_layer27_long",
+  "test_unseen": true
+}
