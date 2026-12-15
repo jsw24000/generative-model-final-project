@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "fresh": 400,
+    "development": 645,
+    "diagnostic": 260,
+    "internal": 78,
+    "causal": 936,
+    "screen": 662,
+    "control": 2
+  },
+  "fresh_unique": 50,
+  "timings": 1176,
+  "plots": 27,
+  "seconds": 10423.709698936997,
+  "rss_gib": 22.704330444335938,
+  "max_gpu": 14.671181201934814,
+  "max_temp": 80,
+  "min_mem_gib": 174.8007698059082
+}
