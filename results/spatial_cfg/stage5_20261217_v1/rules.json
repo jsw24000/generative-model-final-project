@@ -1,0 +1,21 @@
+{
+  "conservative": [
+    -0.002,
+    -0.05
+  ],
+  "aggressive": [
+    -0.005,
+    -0.1
+  ],
+  "tie": 0.02,
+  "bootstrap": 10000,
+  "seed": 20261217,
+  "high_fidelity": 1.1,
+  "diagnostic": "min max normalized loss",
+  "order": "fast within 2%, then reward, negative CLIP loss, simplicity; deployment uses CLIP drop rate then simplicity",
+  "simplicity": "Full Cutoff AltZero Cache2 Extrapolate2 Uhalf P2 F0 F2 F1 P3",
+  "task": "ba78267caab7a37ea3827bf70a19ce5875c820a654125541fd0c0ef89f9b4137",
+  "split": "5e752ef02ba771a90aca045329bba292565183797535eee80c7ed864100a4b83",
+  "sha": "113fe29b099473b69f401068f0ce0eb966f5482d",
+  "initial": "main; only untracked PixArt_Stage5_Codex.md"
+}

@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "test": 1200,
+    "dev": 960,
+    "diag": 100,
+    "timing_test": 350
+  },
+  "missing": [],
+  "elapsed": 9318.393160855005,
+  "gpu": 14.4777512550354,
+  "used_mib": 17599,
+  "rss": 22.525794982910156,
+  "temp": 69,
+  "disk": 6338.83243560791,
+  "exceptions": [
+    "smoke_1797440130955347288"
+  ],
+  "timing_verified": {
+    "base": 105,
+    "12": 180,
+    "10": 180,
+    "extra": 15,
+    "test": 350
+  },
+  "total_trials": 830,
+  "freeze_sha": "096f03c4ee3bdce1acffdc96b1c75c98fe3f5ec7707f7586b73a9146737891d9",
+  "scores_verified": true
+}

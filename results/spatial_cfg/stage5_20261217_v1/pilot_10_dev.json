@@ -1,0 +1,18 @@
+{
+  "count": 72,
+  "peak": 14.462368488311768,
+  "methods": [
+    "10_Cutoff",
+    "10_AltZero",
+    "10_Cache2",
+    "10_Extrapolate2",
+    "10_P2",
+    "10_P3",
+    "10_F0",
+    "10_F1",
+    "10_F2",
+    "10_Uhalf",
+    "10_Reverse",
+    "10_EqualNorm"
+  ]
+}
