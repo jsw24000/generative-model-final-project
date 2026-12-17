@@ -60,7 +60,10 @@ def run(g):
     resources=[]
     for p in sorted(DEST.glob('*.jsonl')):
         if p.stem==g.tag:continue
-        rec=read(p.with_suffix('.json'));q=pd.read_json(p,lines=True)
+        q=pd.read_json(p,lines=True)
+        if p.stem=='bench_test_1797517531529367621' and not p.with_suffix('.json').exists():
+            rec=dict(elapsed=float(q.elapsed_s.max()),error='Session interrupted, no exit summary',guard=None,peak=None)
+        else:rec=read(p.with_suffix('.json'))
         assert q.hw.eq('Not Active').all() and q.thermal.eq('Not Active').all() and set(q.ecc.astype(str))<={'0','[N/A]','N/A'}
         resources.append(dict(unit=p.stem,**rec,temp=q.temp.max(),power=q.watts.max(),gpu_mib=q.gpu_mib.max(),rss_gib=q.rss_kib.max()/2**20,min_available=q.available_kib.min()/2**20,min_disk=q.free_gib.min(),swap=(q.swap_in_pages_s+q.swap_out_pages_s).max(),cpu=q.host_cpu_percent.max()))
     csvwrite(SMALL/'resources.csv',resources)

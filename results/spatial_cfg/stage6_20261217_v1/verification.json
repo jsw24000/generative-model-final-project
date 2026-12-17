@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "pilot_dev": 78,
+    "expand_dev": 30,
+    "risk_dev": 92,
+    "development_dev": 690,
+    "valid_valid": 680,
+    "test_test": 1800,
+    "test_diag": 195,
+    "timing_pilot": 195,
+    "timing_expand": 75,
+    "timing_development": 345,
+    "timing_valid": 255,
+    "timing_test": 525
+  },
+  "verified_rows": 3565,
+  "pilot_nonfinite": 15,
+  "other_nonfinite": [],
+  "prior": 758,
+  "frozen_hashes": 108,
+  "elapsed": 15502.414302306022,
+  "gpu": 14.50678825378418,
+  "used_mib": 17623,
+  "rss": 21.903606414794922,
+  "temp": 71,
+  "disk": 6333.220073699951,
+  "exceptions": [
+    "bench_test_1797517531529367621",
+    "generate_test_test_1797486139510654753"
+  ]
+}

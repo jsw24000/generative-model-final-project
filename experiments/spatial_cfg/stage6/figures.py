@@ -83,9 +83,15 @@ def run(g):
     f,aa=fig(1,3,17,6)
     for ax,k,m in zip(aa,['clip','reward','lpips20'],['clip','reward','fidelity']):
         front=tab[tab['pareto_'+m]];ax.plot(front.speedup,front[k+'_mean'],color=mint,lw=2)
+        used=set()
         for j,(key,row) in enumerate(tab.iterrows()):
-            ax.scatter(row.speedup,row[k+'_mean'],s=140,color=pink if key.startswith('S') else sky if key.startswith('Full') else peach)
-            ax.text(row.speedup,row[k+'_mean'],str(j+1),ha='center',va='center',fontsize=8)
+            col=pink if key.startswith('S') else sky if key.startswith('Full') else peach
+            x,y=row.speedup,row[k+'_mean']
+            ax.scatter(x,y,s=34,color=blue,zorder=3)
+            u,v=(x-1)*300,(y-tab[k+'_mean'].min())/np.ptp(tab[k+'_mean'])*250
+            dx,dy=next((i,h) for d in [13,26,39,52,65] for i,h in [(0,d),(0,-d),(d,0),(-d,0),(d,d),(-d,-d)] if -4<u+i<312 and -6<v+h<257 and all(abs(u+i-a)>19 or abs(v+h-b)>18 for a,b in used))
+            used.add((u+dx,v+dy))
+            ax.annotate(str(j+1),(x,y),xytext=(dx,dy),textcoords='offset points',ha='center',va='center',fontsize=9,bbox=dict(boxstyle='circle,pad=.18',fc=col,ec='none'),arrowprops=dict(arrowstyle='-',color=blue,lw=.7))
         ax.set_xlabel('Speedup vs Full20');ax.set_title(k);ax.grid(color=grey,alpha=.4);ax.set_axisbelow(True)
     f.supxlabel('\n'.join('     '.join(f'{j+1}  {key}' for j,key in enumerate(tab.index) if j//5==i) for i in range(3)),fontsize=11)
     save(f,'07_pareto','Independent test   |   mean scores, non-dominated points linked')
@@ -95,4 +101,10 @@ def run(g):
         for ax,k in zip(axes,['Full20','Full12','Full11','S1B_safe','N12K10_P2']):show(ax,im('test',r.id,k),k)
         axes[0].set_title(r.id+' / Full20',fontsize=10);axes[3].set_title(f'S1B_safe  ΔIR {r.reward:+.2f}',fontsize=11)
     save(f,'08_cases','COCO test   |   highest and lowest spatial reward change vs Full12')
+    f,aa=fig(2,4,14,8)
+    for axes,k in zip(aa,['N12K8_P2','N10K8_P2']):
+        i=tab.at[k,'worst_reward']
+        for ax,name in zip(axes,['Full20',f'Full{int(tab.at[k,"C"])}',tab.at[k,'near'],k]):
+            show(ax,im('test',i,name),name if name!='Full20' else i+'  Full20')
+    save(f,'08_temporal','Largest ImageReward declines vs Full20   |   COCO test')
     history(tab)
